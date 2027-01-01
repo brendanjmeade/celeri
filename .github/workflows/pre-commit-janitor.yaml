@@ -31,7 +31,7 @@ jobs:
       run: bash "${GITHUB_WORKSPACE}/.github/scripts/pre-commit-janitor-commit.sh"
     - name: Open a pull request
       if: steps.commit.outputs.has_changes == 'true'
-      uses: peter-evans/create-pull-request@3ffccacd46053766916f087ce41d627c0b8cf2d1 # v8.1.3
+      uses: peter-evans/create-pull-request@e5b5aa8e18f676760a46ca8f5678522165749f77 # v8.1.5
       id: create-pr
       with:
         token: ${{ secrets.GH_PAT_FOR_PR }}
